@@ -7,3 +7,4 @@ Welcome to the gamezip_powershell wiki!
 
 # Note:
 - include a version with input param for folder name
+- while playing, just open powershell and execute this powershell file when you want to save.
