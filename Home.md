@@ -1,8 +1,9 @@
 Welcome to the gamezip_powershell wiki!
-Goal : for saving game folder before fighting the boss!
-How : 
+# Goal : for saving game folder before fighting the boss!
+# How : 
 - put the gamezip.ps1 to the parent folder of  the want-to-zip folder
 - change the params $folder in the powershell file.
 - execute it.
-Note:
+
+# Note:
 - include a version with input param for folder name
